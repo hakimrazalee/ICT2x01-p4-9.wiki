@@ -2,7 +2,7 @@
 
 ![](https://i.im.ge/2021/09/08/QWAYux.png)
 
-## What is <Enter Project Name Here>?
+## What is "<Enter Project Name Here>"?
 
 With the rise of the digital age, people are more connected than they ever have been. Children as young as primary school students are able to use social media and internet services through their personal smartphones. Schools are also looking towards using smart-devices to help cultivate their learning.
 
