@@ -1,6 +1,6 @@
 # Welcome to the ICT2x01-p4-9 wiki!
 
-![(https://im.ge/i/QWAYux)]
+![](https://i.im.ge/2021/09/08/QWAYux.png)
 
 ## What is <Enter Project Name Here>?
 
